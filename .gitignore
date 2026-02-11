@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environment
+env/
+
+# Build artifacts
+build/
+dist/
+
+# Local database
+monitoreo_red.db
